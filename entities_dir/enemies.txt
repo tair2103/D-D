@@ -1,0 +1,18 @@
+#Monsters (Type, Name, Tile, Health, Attack, Defense, Experience_Value, VisionRange)
+M,Lannister Solider,s,80,8,3,25,3
+M,Lannister Knight,k,200,14,8,50,4
+M,Queen’s Guard,q,400,20,15,100,5
+M,Wright,z,600,30,15,100,3
+M,Bear-Wright,b,1000,75,30,250,4
+M,Giant-Wright,g,1500,100,40,500,5
+M,White Walker,w,2000,150,50,1000,6
+
+#Bosses (Type, Name, Tile, Health, Attack, Defense, Experience_Value, VisionRange, AbilityFrequency)
+B,The Mountain,M,1000,60,25,500,6,5
+B,Queen Cersei,C,100,10,10,1000,1,8
+B,Night’s King,K,5000,300,150,5000,8,3
+
+#Traps (Type, Name, Tile, Health, Attack, Defense, Experience_Value, VisibilityTime, InvisibilityTime)
+T,Bonus Trap,B,1,1,1,250,1,5
+T,Queen's Trap,Q,250,50,10,100,3,7
+T,Death Trap,D,500,100,20,250,1,10
