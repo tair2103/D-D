@@ -40,7 +40,7 @@ public class GameRunner {
             messageCallback.send(
                     """
                             * User input guide *\s
-                            Movement: UP = d, DOWN = s, LEFT = a, RIGHT = d\s
+                            Movement: UP = w, DOWN = s, LEFT = a, RIGHT = d\s
                             Special ability: e\s
                             Skip turn: q\s
                             """
