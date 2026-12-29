@@ -1,6 +1,6 @@
 # Dungeon Game
 
-A turn-based dungeon game for the terminal, inspired by D&D and written in Java. You choose a character, explore a board, fight enemies and try to clear every level. Built as an object-oriented programming course project in the Software Engineering program at Ben-Gurion University.
+A turn-based dungeon game for the terminal, inspired by D&D and written in Java. You choose a character, explore a board, fight enemies and try to clear every level. Built as a pair project for an object-oriented programming course in the Software Engineering program at Ben-Gurion University.
 
 ```
 #################################################
